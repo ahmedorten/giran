@@ -53,6 +53,6 @@ td{padding:13px 12px;border-bottom:1px solid var(--line)}tr:last-child td{border
 .login-card label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
 .login-card input{padding:12px;border:1px solid var(--line);border-radius:12px;font-size:15px;font-family:inherit}
 .err{background:#fee2e2;color:#991b1b;padding:10px;border-radius:10px}.demo{text-align:center;color:var(--muted);font-size:12.5px;direction:ltr}
-@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}.grid2,.kanban,.login-wrap{grid-template-columns:1fr}.side{display:none}.main{padding:18px}}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}.grid2,.kanban,.login-wrap{grid-template-columns:1fr}.shell{flex-direction:column}.side{width:100%;height:auto;position:static;flex-direction:row;align-items:center;padding:10px;gap:8px;overflow-x:auto}.brand{margin:0;font-size:20px}.side nav{flex-direction:row;flex:none}.side nav a{white-space:nowrap;padding:8px 12px}.side nav a i{display:none}.me{display:none}.main{padding:18px}}
 i{font-style:normal;font-size:8px;opacity:.6;align-self:center}
 .logo{font-weight:800;width:42px;text-align:center}

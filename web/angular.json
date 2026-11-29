@@ -76,6 +76,17 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "demo": {
+              "fileReplacements": [
+                {
+                  "replace": "src/app/core/mode.ts",
+                  "with": "src/app/core/mode.demo.ts"
+                }
+              ],
+              "baseHref": "/giran/",
+              "outputHashing": "all",
+              "optimization": true
             }
           },
           "defaultConfiguration": "production"

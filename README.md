@@ -4,6 +4,12 @@ Building management for Egyptian apartment buildings (عمارات). The buildin
 
 Built as a full-stack .NET + Angular project: Clean Architecture API, SQL Server, JWT auth, Angular 17 Arabic RTL UI, Docker and CI.
 
+## Live demo
+
+https://ahmedorten.github.io/giran/
+
+The hosted demo is the Angular app running against captured sample data in the browser (static hosting, no backend). Log in with `manager@giran.app` / `Manager@12345`. Moving a maintenance ticket between statuses works in the open tab and resets on reload. The real API (Giran.Api) runs locally or with docker compose. Build the demo with `npx ng build --configuration demo`.
+
 ## Screenshots
 
 | Dashboard | Maintenance board |

@@ -8,7 +8,7 @@ Built as a full-stack .NET + Angular project: Clean Architecture API, SQL Server
 
 https://ahmedorten.github.io/giran/
 
-The hosted demo is the Angular app running against captured sample data in the browser (static hosting, no backend). Log in with `manager@giran.app` / `Manager@12345`. Moving a maintenance ticket between statuses works in the open tab and resets on reload. The real API (Giran.Api) runs locally or with docker compose. Build the demo with `npx ng build --configuration demo`.
+The hosted demo is the Angular app running against captured sample data in the browser (static hosting, no backend). Log in with `manager@giran.app` / `Manager@12345`. Everything is interactive (generate dues, record payments, add or delete expenses and announcements, open and move maintenance tickets) but changes live in the open tab only and reset on reload. The real API (Giran.Api) runs locally or with docker compose. Build the demo with `npx ng build --configuration demo`.
 
 ## Screenshots
 
@@ -19,6 +19,10 @@ The hosted demo is the Angular app running against captured sample data in the b
 | ![Dues](docs/screenshots/03-dues.png) | ![Statement](docs/screenshots/07-statement.png) |
 | Expenses | Announcements |
 | ![Expenses](docs/screenshots/04-expenses.png) | ![Announcements](docs/screenshots/06-announcements.png) |
+| Add expense form | Record a payment |
+| ![Add expense](docs/screenshots/08-add-expense-form.png) | ![Payment](docs/screenshots/09-record-payment.png) |
+| Residents and units | |
+| ![Residents](docs/screenshots/10-residents.png) | |
 
 ## Features
 
@@ -99,5 +103,5 @@ dotnet test Giran.sln
 
 ## Notes
 
-- The UI currently covers the read flows plus moving maintenance tickets between statuses. Creating dues, payments and expenses is available through the API (Swagger) and is the next UI step.
+- The UI covers every flow the API exposes for day-to-day use: dues generation, payments, expenses, maintenance, announcements, residents and units, and the monthly statement. Adding units/residents and editing a building are still API-only (Swagger).
 - Demo credentials and the dev signing key in `appsettings.json` are for local development only. Set `Jwt__Key` and the connection string from the environment in any real deployment.

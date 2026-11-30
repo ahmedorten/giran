@@ -53,4 +53,14 @@ export class ApiService {
   statement(b: string) { return this.http.get<Statement>(`${this.base}/buildings/${b}/statement`); }
   maintenance() { return this.http.get<MaintenanceRequest[]>(`${this.base}/maintenance`); }
   setStatus(id: string, status: string) { return this.http.patch<MaintenanceRequest>(`${this.base}/maintenance/${id}/status`, { status, resolutionNote: null }); }
+
+  generateDues(b: string, period: string) { return this.http.post<{ created: number }>(`${this.base}/buildings/${b}/dues/generate`, { period, amountOverride: null, dueDate: null }); }
+  pay(b: string, dueId: string, amount: number, method: string) { return this.http.post(`${this.base}/buildings/${b}/payments`, { dueId, amount, method, reference: null, paidAt: null, note: null }); }
+  addExpense(b: string, x: { category: string; title: string; amount: number; vendor: string | null; spentAt: string }) { return this.http.post<Expense>(`${this.base}/buildings/${b}/expenses`, { ...x, description: null, receiptUrl: null }); }
+  deleteExpense(b: string, id: string) { return this.http.delete(`${this.base}/buildings/${b}/expenses/${id}`); }
+  addAnnouncement(b: string, title: string, body: string, isPinned: boolean) { return this.http.post<Announcement>(`${this.base}/buildings/${b}/announcements`, { buildingId: b, title, body, isPinned }); }
+  deleteAnnouncement(b: string, id: string) { return this.http.delete(`${this.base}/buildings/${b}/announcements/${id}`); }
+  addRequest(b: string, title: string, description: string, category: string, priority: string) { return this.http.post<MaintenanceRequest>(`${this.base}/maintenance`, { buildingId: b, unitId: null, title, description, category, priority, photoUrl: null }); }
+  units(b: string) { return this.http.get<any[]>(`${this.base}/buildings/${b}/units`); }
+  residents(b: string) { return this.http.get<any[]>(`${this.base}/buildings/${b}/residents`); }
 }

@@ -769,5 +769,153 @@ export const DEMO: any = {
    "createdAt": "2026-11-09T23:00:29.780337Z",
    "resolvedAt": "2026-11-12T23:00:29.780337Z"
   }
+ ],
+ "units": [
+  {
+   "id": "d09f8779-5b46-4dfd-81c8-ecb016e9d5b6",
+   "number": "1",
+   "floor": 0,
+   "rooms": 2,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "32d63bba-01e5-4fad-a994-ec824e482f36",
+   "number": "2",
+   "floor": 0,
+   "rooms": 3,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "cc9cf34a-45a4-4182-b5b0-7d55129ea3cb",
+   "number": "3",
+   "floor": 1,
+   "rooms": 3,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "328dbe2d-1e67-479e-9398-99a68d42f983",
+   "number": "4",
+   "floor": 1,
+   "rooms": 2,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "eb7ec983-5245-4da0-8009-71635d86ff81",
+   "number": "5",
+   "floor": 2,
+   "rooms": 3,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "5f83ed78-e6fe-4ada-92d1-deb142c3f99e",
+   "number": "6",
+   "floor": 2,
+   "rooms": 3,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 1
+  },
+  {
+   "id": "226de458-6c3b-4e54-a900-3431756263b4",
+   "number": "7",
+   "floor": 3,
+   "rooms": 2,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 0
+  },
+  {
+   "id": "31419356-2c15-4efc-8605-cf7ba9846938",
+   "number": "8",
+   "floor": 3,
+   "rooms": 3,
+   "monthlyFee": 350,
+   "notes": null,
+   "residentsCount": 0
+  }
+ ],
+ "residents": [
+  {
+   "id": "829c42aa-83e0-43c8-b0b9-6b934576c1c0",
+   "fullName": "سارة حسن",
+   "email": "resident@giran.app",
+   "phone": "01001234567",
+   "unitId": "d09f8779-5b46-4dfd-81c8-ecb016e9d5b6",
+   "unitNumber": "1",
+   "isOwner": true,
+   "isActive": true,
+   "hasAccount": true,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  },
+  {
+   "id": "980bda5f-5529-4a69-b19e-6d46c50acc3d",
+   "fullName": "مصطفى كامل",
+   "email": "mostafa@example.com",
+   "phone": "01007654321",
+   "unitId": "32d63bba-01e5-4fad-a994-ec824e482f36",
+   "unitNumber": "2",
+   "isOwner": true,
+   "isActive": true,
+   "hasAccount": false,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  },
+  {
+   "id": "cfaa12bc-2ef7-4789-94de-e5d9219c4cc9",
+   "fullName": "هند فؤاد",
+   "email": "hend@example.com",
+   "phone": "01112345678",
+   "unitId": "cc9cf34a-45a4-4182-b5b0-7d55129ea3cb",
+   "unitNumber": "3",
+   "isOwner": false,
+   "isActive": true,
+   "hasAccount": false,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  },
+  {
+   "id": "fd59bcd7-c0da-482c-80d4-2fc7d57099fb",
+   "fullName": "كريم الشاذلي",
+   "email": "karim@example.com",
+   "phone": "01223456789",
+   "unitId": "328dbe2d-1e67-479e-9398-99a68d42f983",
+   "unitNumber": "4",
+   "isOwner": true,
+   "isActive": true,
+   "hasAccount": false,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  },
+  {
+   "id": "dd5b9dc8-10b2-4173-a38d-4274154600de",
+   "fullName": "نهى سامي",
+   "email": "noha@example.com",
+   "phone": "01098765432",
+   "unitId": "eb7ec983-5245-4da0-8009-71635d86ff81",
+   "unitNumber": "5",
+   "isOwner": false,
+   "isActive": true,
+   "hasAccount": false,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  },
+  {
+   "id": "799bd8cf-a53c-4686-a01c-07855381ab7d",
+   "fullName": "عمرو زكي",
+   "email": "amr@example.com",
+   "phone": "01134567890",
+   "unitId": "5f83ed78-e6fe-4ada-92d1-deb142c3f99e",
+   "unitNumber": "6",
+   "isOwner": true,
+   "isActive": true,
+   "hasAccount": false,
+   "joinedAt": "2026-06-30T18:22:19.2295418Z"
+  }
  ]
 };

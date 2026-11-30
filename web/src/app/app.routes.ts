@@ -13,6 +13,7 @@ export const routes: Routes = [
       { path: 'expenses', loadComponent: () => import('./pages/expenses.component').then(m => m.ExpensesComponent) },
       { path: 'maintenance', loadComponent: () => import('./pages/maintenance.component').then(m => m.MaintenanceComponent) },
       { path: 'announcements', loadComponent: () => import('./pages/announcements.component').then(m => m.AnnouncementsComponent) },
+      { path: 'residents', loadComponent: () => import('./pages/residents.component').then(m => m.ResidentsComponent) },
       { path: 'statement', loadComponent: () => import('./pages/statement.component').then(m => m.StatementComponent) }
     ]
   },

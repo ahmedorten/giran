@@ -30,6 +30,7 @@ export class ShellComponent {
     { path: '/expenses', label: 'المصروفات', icon: '●' },
     { path: '/maintenance', label: 'الصيانة', icon: '●' },
     { path: '/announcements', label: 'الإعلانات', icon: '●' },
+    { path: '/residents', label: 'السكان', icon: '●' },
     { path: '/statement', label: 'كشف الحساب', icon: '●' }
   ];
   logout() { this.api.logout(); this.router.navigate(['/login']); }
